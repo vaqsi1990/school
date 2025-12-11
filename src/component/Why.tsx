@@ -35,11 +35,11 @@ const Why = () => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
             viewport={{ once: true }}
-            whileHover={{ y: -10, scale: 1.05 }}
+
           >
             <motion.div 
               className="mb-6 flex justify-center"
-              whileHover={{ rotate: 360 }}
+           
               transition={{ duration: 0.6 }}
             >
               <div className="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center">
@@ -71,11 +71,11 @@ const Why = () => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
             viewport={{ once: true }}
-            whileHover={{ y: -10, scale: 1.05 }}
+        
           >
             <motion.div 
               className="mb-6 flex justify-center"
-              whileHover={{ rotate: 360 }}
+       
               transition={{ duration: 0.6 }}
             >
               <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center">
@@ -107,11 +107,11 @@ const Why = () => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
             viewport={{ once: true }}
-            whileHover={{ y: -10, scale: 1.05 }}
+    
           >
             <motion.div 
               className="mb-6 flex justify-center"
-              whileHover={{ rotate: 360 }}
+          
               transition={{ duration: 0.6 }}
             >
               <div className="w-20 h-20 bg-purple-100 rounded-full flex items-center justify-center">
@@ -143,11 +143,11 @@ const Why = () => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
             viewport={{ once: true }}
-            whileHover={{ y: -10, scale: 1.05 }}
+
           >
             <motion.div 
               className="mb-6 flex justify-center"
-              whileHover={{ rotate: 360 }}
+            
               transition={{ duration: 0.6 }}
             >
               <div className="w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center">
