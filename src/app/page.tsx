@@ -4,7 +4,7 @@ import Why from '@/component/Why'
 import TestQuestionsForAll from '@/component/TestQuestionsForAll'
 import News from '@/component/News'
 
-
+console.log('ds')
 
 
 export default function Home() {
